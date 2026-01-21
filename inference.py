@@ -104,8 +104,8 @@ def infer(model, model_type, dataset, sequence, dataloader_dict, output_folder, 
     
     #dataset = 'MSCMR'
     if dataset in ['MSCMR', 'ACDC']:
-        test_folder = "../Datasets/{}/test/{}/images/".format(dataset, sequence)
-        label_folder = "../Datasets/{}/test/{}/labels/".format(dataset, sequence)
+        test_folder = "/mnt/nas/share/home/xky/datasets/{}/test/{}/images/".format(dataset, sequence)
+        label_folder = "/mnt/nas/share/home/xky/datasets/{}/test/{}/labels/".format(dataset, sequence)
     else:
         raise ValueError('Invalid dataset: {}'.format(dataset))
     

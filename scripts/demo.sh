@@ -1,5 +1,6 @@
 #!/bin/sh
-
+GPU_ID=$1
+echo ">>> SELECTED GPU:$GPU_ID"
 #---------------------------------------BayeSeg--------------------------------------#
 # train Unet
 # CUDA_VISIBLE_DEVICES=0 python -u main.py --model Unet --batch_size 8 --output_dir logs/Unet --device cuda
@@ -23,4 +24,4 @@
 # CUDA_VISIBLE_DEVICES=0 python -u main.py --model Baseline --eval --dataset MSCMR --sequence LGR --resume logs/Baseline/checkpoint.pth --output_dir results --device cuda
 
 # test BayeSeg
-# CUDA_VISIBLE_DEVICES=0 python -u main.py --model BayeSeg --eval --dataset MSCMR --sequence LGR --resume logs/BayeSeg/checkpoint.pth --output_dir results --device cuda
+CUDA_VISIBLE_DEVICES=$GPU_ID python -u ../main.py --model BayeSeg --eval --dataset MSCMR --sequence LGR --resume ../logs/BayeSeg/checkpoint.pth --output_dir ../results --device cuda

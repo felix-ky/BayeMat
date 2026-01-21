@@ -5,6 +5,7 @@ def add_experiment_args(parser: ArgumentParser) -> None:
     tasks = {
         # 'MR': {'lab_values': [0, 600, 200, 500], 'out_channels': 4}
         'MR': {'lab_values': [0, 1, 2, 3], 'out_channels': 4}
+        # 'Seg': {'lab_values': [0, 1], 'out_channels': 2} # for matting
         }
     
     # Experiment

@@ -1,0 +1,7 @@
+logs/
+results/
+models/__pycache__/*
+requirements.txt
+data/__pycache__/*
+util/__pycache__/*
+*.pyc
